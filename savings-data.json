@@ -52,7 +52,7 @@
         { "id": "r2", "name": "Joseph", "saved": 15000, "photo": "photos/joseph.jpg" },
         { "id": "r3", "name": "Paula",  "saved": 15000, "photo": "photos/paula.jpg"  },
         { "id": "r4", "name": "Paul",   "saved": 15000, "photo": "photos/paul.jpg"   },
-        { "id": "r5", "name": "Keila",  "saved": 15000, "photo": "photos/keila.jpg"  },
+        { "id": "r5", "name": "Keila",  "saved": 16000, "photo": "photos/keila.jpg"  },
         { "id": "r6", "name": "Lucas",  "saved": 15480, "photo": "photos/lucas.jpg"  }
       ]
     }
